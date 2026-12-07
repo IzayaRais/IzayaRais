@@ -242,7 +242,7 @@ The repository list below is refreshed automatically, so this section reflects t
 |:---|:---|:---|
 | [hallmark](https://github.com/IzayaRais/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | 2026-10-30 |
 | [downloadcraft](https://github.com/IzayaRais/downloadcraft) | DownloadCraft - lightweight offline-first IDM alternative in Rust (egui GUI + CLI, segmented downloads, scheduler, brow… | 2026-10-28 |
-| [geo-sleuth](https://github.com/IzayaRais/geo-sleuth) | An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and s… | 2026-10-12 |
+| [3d-dashboard-skill](https://github.com/IzayaRais/3d-dashboard-skill) | No description provided | 2026-10-18 |
 <!-- END_RECENT_REPOS -->
 
 ## Weekly build log
@@ -250,7 +250,7 @@ The repository list below is refreshed automatically, so this section reflects t
 <!-- START_WEEKLY_PULSE -->
 <div align="center">
 
-> From 2026-11-23 to 2026-11-30, the public workbench recorded no repository commits.
+> From 2026-11-30 to 2026-12-07, the public workbench recorded no repository commits.
 
 </div>
 
@@ -265,7 +265,7 @@ The repository list below is refreshed automatically, so this section reflects t
 
 ### This Week in the Lab
 
-From 2026-11-23 to 2026-11-30, the public workbench recorded no repository commits.
+From 2026-11-30 to 2026-12-07, the public workbench recorded no repository commits.
 
 ### Latest pushes
 
@@ -290,8 +290,8 @@ From 2026-11-23 to 2026-11-30, the public workbench recorded no repository commi
 |:---|:---:|:---:|:---|
 | [hallmark](https://github.com/IzayaRais/hallmark) | [in progress] | 1 | — |
 | [downloadcraft](https://github.com/IzayaRais/downloadcraft) | [in progress] | 1 | — |
+| [3d-dashboard-skill](https://github.com/IzayaRais/3d-dashboard-skill) | [in progress] | 0 | — |
 | [geo-sleuth](https://github.com/IzayaRais/geo-sleuth) | [in progress] | 0 | — |
-| [epic-utility-hub](https://github.com/IzayaRais/epic-utility-hub) | [in progress] | 0 | — |
 <!-- END_PROJECT_HEALTH -->
 
 ## Collaboration status
